@@ -1,0 +1,6 @@
+{
+  "name": "COSMO DENT — Futuristic Dental Care",
+  "description": "Modern futuristic dental clinic featuring cosmetic smile design, 3D-guided implant dentistry, dark-mode neon cyan aesthetics, and an online appointment booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
